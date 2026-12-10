@@ -1,0 +1,6 @@
+{
+  "name": "Русский Квест: Путь к свободной речи",
+  "description": "Полноценная одиночная RPG-игра для изучения русского языка с интерфейсом на туркменском языке.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
